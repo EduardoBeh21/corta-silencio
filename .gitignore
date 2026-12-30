@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Mídia usada em testes manuais
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
